@@ -90,6 +90,7 @@ Before starting, ensure you have:
 3. **curl** or an API client (Postman, Bruno) — this guide uses `curl`
 4. The base URLs above set for your deployment
 
+> [!NOTE]
 > **Tip**: A ready-to-use Postman collection that automates this entire walkthrough (and adds presentation + revocation) is available at [`docs/api/postman/Tractus-X_IdentityHub_Local_E2E.json`](../../api/postman/Tractus-X_IdentityHub_Local_E2E.json). Import it, set the two super-user API keys, and run the folders in order — see [docs/api/README.md](../../api/README.md).
 
 ---

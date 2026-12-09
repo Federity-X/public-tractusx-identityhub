@@ -6,6 +6,7 @@
 
 After creating and activating participant contexts, verify that the DID documents are published and resolvable. This is essential — the DCP flow relies on both parties being able to resolve each other's DIDs.
 
+> [!IMPORTANT]
 > **Which method applies to your deployment?** The `curl .../.well-known/did.json` commands
 > below assume **domain-root DIDs** served over a public hostname (the Helm/ingress model, e.g.
 > `did:web:issuer-service.example.com`). On **Docker Compose** the DIDs are container-internal

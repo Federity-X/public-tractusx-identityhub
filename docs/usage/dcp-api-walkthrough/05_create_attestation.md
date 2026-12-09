@@ -36,9 +36,9 @@ The separate `custom_attestation_claims` table is not populated by holder regist
 
 ```
 ┌───────────────────────────────────────┐         ┌────────────────────────────────────────┐
-│   Attestation Config                  │         │   holders table                        │
+│         Attestation Config            |         │              holders table             │
 │                                       │         │                                        │
-│  type: "database"                     │────────►│  holder_name                           │
+│ type: "database"                      │────────►│  holder_name                           │
 │ tableName: "holders"                  │  reads  │  did                                   │
 │ idColumn: "holder_id"                 │         │  holder_id                             │
 └───────────────────────────────────────┘         └────────────────────────────────────────┘
